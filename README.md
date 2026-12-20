@@ -56,6 +56,10 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+int main() { float math, science, english, average; char grade;
+
 printf("Enter marks in Math: ");
 scanf("%f", &math);
 
